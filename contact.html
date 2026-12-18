@@ -17,12 +17,105 @@
         <a href="contact.html">Contact</a>
       </nav>
     </header>
+
     <main>
-      <h1>Contact Us</h1>
-      <p>Book an appointment or reach out with any questions.</p>
+      <section class="hero">
+        <h1>Contact Us</h1>
+        <p>
+          Ready to book an appointment or have a question about our services?
+          Reach out using the details below or send us an appointment request.
+        </p>
+      </section>
+
+      <section class="card-grid">
+        <article class="card">
+          <h3>Clinic Details</h3>
+          <p>
+            <strong>Location:</strong> Kijani Plaza, 2nd Floor, Suite 204<br />
+            Lang'ata Road, Nairobi, Kenya
+          </p>
+          <p><strong>Main Phone:</strong> +254 712 345 678</p>
+          <p><strong>WhatsApp:</strong> +254 712 345 678</p>
+          <p><strong>Emergency Line:</strong> +254 798 765 432</p>
+          <p><strong>Email:</strong> appointments@kijanidental.co.ke</p>
+          <p>
+            <strong>Opening Hours:</strong><br />
+            Monday – Friday: 8:00 AM – 6:00 PM<br />
+            Saturday: 9:00 AM – 2:00 PM<br />
+            Sunday & Public Holidays: Closed (Emergency calls only)
+          </p>
+          <p>
+            <strong>Parking & Access:</strong> Free patient parking on the
+            ground floor; wheelchair-accessible elevator to the 2nd floor.
+          </p>
+          <p>
+            <strong>Payments Accepted:</strong> M-Pesa (Paybill 400200), Visa,
+            Mastercard, Cash, and major local dental insurance providers.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Request an Appointment</h3>
+          <form class="contact-form">
+            <label for="name">Full Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="e.g., Wanjiku Njoroge"
+              required
+            />
+
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="e.g., +254 712 000 000"
+              required
+            />
+
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="e.g., wanjiku@example.com"
+              required
+            />
+
+            <label for="service">Service Needed</label>
+            <select id="service" name="service">
+              <option>Routine Checkup & Cleaning</option>
+              <option>Teeth Whitening</option>
+              <option>Fillings & Restorations</option>
+              <option>Pediatric Dentistry</option>
+              <option>Orthodontics & Aligners</option>
+              <option>Emergency Dental Care</option>
+            </select>
+
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" name="date" value="2026-12-21" />
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="e.g., Looking for a morning slot for a routine cleaning and checkup."
+            ></textarea>
+
+            <button type="submit" class="btn btn-primary">Send Request</button>
+          </form>
+        </article>
+      </section>
     </main>
+
     <footer>
-      <p>Demonstration dental clinic website.</p>
+      <p>
+        Kijani Dental — Kijani Plaza, 2nd Floor, Lang'ata Road, Nairobi |
+        +254 712 345 678 | Demonstration dental clinic website.
+      </p>
     </footer>
   </body>
 </html>

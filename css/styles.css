@@ -70,3 +70,79 @@ footer {
   color: var(--muted);
   font-size: 0.9rem;
 }
+.hero {
+  padding: 3rem 0;
+  max-width: 680px;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  color: var(--muted);
+  margin-bottom: 1.75rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.4rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+.btn-secondary {
+  border: 1.5px solid var(--primary);
+  color: var(--primary);
+  background-color: transparent;
+}
+
+.btn-secondary:hover {
+  background-color: #e6f2ed;
+}
+
+.features {
+  margin-top: 2rem;
+}
+
+.features h2 {
+  font-size: 1.6rem;
+  color: var(--primary-dark);
+  margin-bottom: 1.25rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  background-color: var(--surface);
+  border: 1px solid #d7e6df;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: var(--primary);
+}
+
+.card p {
+  color: var(--muted);
+  margin-bottom: 0;
+}
